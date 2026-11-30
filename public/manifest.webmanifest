@@ -1,0 +1,19 @@
+﻿{
+  "name": "Français Cardio IT Trainer",
+  "short_name": "Cardio French",
+  "description": "Slimme woordentrainer voor Franstalige Cardio IT-projecten",
+  "start_url": "/francais-cardio-it/",
+  "scope": "/francais-cardio-it/",
+  "display": "standalone",
+  "background_color": "#f4f8fb",
+  "theme_color": "#08243f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/francais-cardio-it/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
